@@ -69,14 +69,11 @@ window.UniverseGallery = (() => {
     button.setAttribute("aria-label", `Open photo: ${caption}`);
     const media = document.createElement("span");
     media.className = "gallery-media";
-    const badge = document.createElement("span");
-    badge.className = "gallery-used-badge";
-    badge.textContent = "Used";
     const image = document.createElement("img");
     image.src = `assets/images/${file}`;
     image.alt = caption;
     image.loading = "lazy";
-    media.append(badge, image);
+    media.append(image);
     button.append(media);
     card.append(button);
     if (caption || date) {

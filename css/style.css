@@ -142,9 +142,9 @@ img, video { display: block; max-width: 100%; }
 .section-header { margin: 0 auto 90px; text-align: center; }
 .gallery {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: start;
-  gap: clamp(14px, 1.6vw, 24px);
+  gap: clamp(10px, 1.2vw, 18px);
   max-width: 1320px;
   margin: 0 auto;
 }
@@ -155,10 +155,10 @@ img, video { display: block; max-width: 100%; }
   min-width: 0;
   margin: 0;
 }
-.gallery-card button, .gallery-card .video-card { width: 100%; padding: 0; border: 0; color: inherit; background: none; text-align: left; }
+.gallery-card button { width: 100%; padding: 0; border: 0; color: inherit; background: none; text-align: left; }
 .gallery-card button { display: block; }
-.gallery-media { position: relative; overflow: hidden; aspect-ratio: 4 / 5; background: var(--slate); }
-.gallery-card button img, .gallery-card .video-card video { width: 100%; height: 100%; object-fit: cover; filter: saturate(.78) contrast(.96); transition: transform .8s var(--ease), filter .8s var(--ease); }
+.gallery-media { position: relative; display: block; width: 100%; overflow: hidden; aspect-ratio: 4 / 5; background: var(--slate); }
+.gallery-card button img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.78) contrast(.96); transition: transform .8s var(--ease), filter .8s var(--ease); }
 .gallery-card button:hover img { transform: scale(1.035); filter: saturate(.92) contrast(1); }
 .gallery-card figcaption { display: flex; justify-content: space-between; gap: 16px; padding: 15px 2px 0; color: rgba(233,223,208,.68); font-size: .75rem; }
 .gallery-card figcaption {
@@ -204,13 +204,11 @@ img, video { display: block; max-width: 100%; }
   margin: 0 auto;
 }
 .moving-memories .section-kicker { margin-bottom: 28px; }
-.video-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-.video-card { position: relative; margin: 0; }
-.video-card button { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden; padding: 0; border: 0; background: #08090e; }
+.video-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; gap: clamp(10px, 1.2vw, 18px); }
+.video-card { position: relative; margin: 0; overflow: hidden; aspect-ratio: 4 / 5; background: #050609; cursor: pointer; }
+.video-card button { position: relative; display: block; width: 100%; height: 100%; aspect-ratio: 4 / 5; overflow: hidden; padding: 0; border: 0; background: #08090e; }
 .video-card video { width: 100%; height: 100%; object-fit: cover; filter: saturate(.72) contrast(.96); }
 .video-play { position: absolute; inset: 0; display: grid; width: 46px; height: 46px; place-items: center; margin: auto; border: 1px solid rgba(233,223,208,.7); border-radius: 50%; color: var(--ivory); background: rgba(11,13,20,.5); backdrop-filter: blur(6px); }
-.video-card { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #050609; cursor: pointer; }
-.video-card::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; width: 58px; height: 58px; margin: auto; border: 1px solid rgba(233,223,208,.75); border-radius: 50%; background: rgba(11,13,20,.38); backdrop-filter: blur(5px); }
 .chapter-link-wrap { margin-top: 90px; text-align: center; }
 
 .timeline-section { min-height: auto; padding: 150px 6vw 170px; background: var(--black); }

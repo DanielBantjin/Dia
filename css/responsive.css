@@ -11,7 +11,7 @@
   .introduction { padding: 110px 24px; }
   .intro-grid { grid-template-columns: 1fr; gap: 60px; }
   .intro-image { height: 68vh; }
-  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .photo-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .gallery-card, .gallery-card:nth-child(n) { grid-column: span 1; margin-top: 0; }
   .video-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -36,7 +36,7 @@
   .intro-text { font-size: 1.25rem; }
   .intro-image { height: 58vh; }
   .memories { padding: 110px 16px 90px; }
-  .gallery { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .gallery-card,
   .gallery-card:nth-child(n) { grid-column: span 1; width: 100%; margin: 0 !important; }
