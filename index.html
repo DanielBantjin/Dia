@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0D14">
+  <title>Our Little Universe</title>
+  <meta name="description" content="A cinematic collection of moments and memories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="page-transition" aria-hidden="true"></div>
+
+  <nav class="direct-nav" aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#memories" class="nav-link">Memories</a>
+      <a href="#photos" class="nav-link">Photos</a>
+      <a href="#timeline" class="nav-link">Timeline</a>
+      <a href="#letter" class="nav-link">Letter</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="opening section" id="home" data-section="home">
+      <div class="night-sky" aria-hidden="true">
+        <div class="stars stars-near"></div>
+        <div class="stars stars-far"></div>
+        <div class="nebula"></div>
+      </div>
+      <div class="opening-content">
+        <p class="eyebrow reveal-text">A memory, softly kept</p>
+        <h1 class="opening-title reveal-text">Our Little Universe</h1>
+        <p class="opening-subtitle reveal-text">To someone who unknowingly became a beautiful part of my story...</p>
+        <a class="gold-button opening-button" href="#introduction">
+          <span>Begin Our Story</span>
+          <span class="button-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <div class="scroll-mark" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="introduction section" id="introduction" data-section="introduction">
+      <div class="intro-orbit" aria-hidden="true"></div>
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p class="section-kicker">Chapter I</p>
+          <h2 class="section-title scroll-reveal">Before Everything</h2>
+          <p class="intro-text scroll-reveal">I never really planned for any of this. But somehow, some moments became memories I wish I could revisit.</p>
+          <a class="text-link scroll-reveal" href="#memories">Discover More <span>→</span></a>
+        </div>
+        <figure class="intro-image image-reveal" data-parallax>
+          <!-- USED ASSET: 1798649685386.jpg -->
+          <img src="assets/images/1798649685386.jpg" alt="A precious memory" loading="lazy">
+          <figcaption>One small moment</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories" data-section="memories">
+      <header class="section-header">
+        <p class="section-kicker">Chapter II</p>
+        <h2 class="section-title scroll-reveal">Moments We Kept</h2>
+      </header>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
+      <div class="moving-memories">
+        <p class="section-kicker">Moving Memories</p>
+        <div class="video-strip" id="video-strip" aria-label="Video memories"></div>
+      </div>
+      <div class="chapter-link-wrap">
+        <a class="text-link" href="#photos">View All Photos <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="photos-section section" id="photos" data-section="photos">
+      <header class="section-header">
+        <p class="section-kicker">Photo Collection</p>
+        <h2 class="section-title scroll-reveal">Every Moment</h2>
+        <p class="photos-description">One place for every photo I want to keep.</p>
+        <span class="photo-count" id="photo-count" aria-live="polite"></span>
+      </header>
+      <div class="photo-gallery" id="photo-gallery" aria-live="polite"></div>
+      <div class="chapter-link-wrap">
+        <a class="text-link" href="#timeline">Next Chapter <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="timeline-section section" id="timeline" data-section="timeline">
+      <header class="section-header">
+        <p class="section-kicker">Chapter III</p>
+        <h2 class="section-title scroll-reveal">Our Chapters</h2>
+      </header>
+      <div class="timeline">
+        <div class="timeline-progress" aria-hidden="true"><span></span></div>
+        <article class="timeline-item scroll-reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <time datetime="2024-01-01">The beginning</time>
+          <div class="timeline-card">
+            <h3>The First Hello</h3>
+            <p>A simple beginning that quietly became the start of something worth remembering.</p>
+          </div>
+        </article>
+        <article class="timeline-item scroll-reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <time datetime="2024-03-14">An unexpected day</time>
+          <div class="timeline-card">
+            <!-- USED ASSET: 1798649685423.jpg -->
+            <img src="assets/images/1798649685423.jpg" alt="Timeline memory" loading="lazy">
+            <h3>The Unexpected Moment</h3>
+            <p>The kind of ordinary day that stayed extraordinary in memory.</p>
+          </div>
+        </article>
+        <article class="timeline-item scroll-reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <time datetime="2024-07-20">Little things</time>
+          <div class="timeline-card">
+            <h3>Little Things</h3>
+            <p>A collection of glances, laughter, and quiet seconds that mattered more than they seemed.</p>
+          </div>
+        </article>
+        <article class="timeline-item scroll-reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <time datetime="2025-02-16">The memories</time>
+          <div class="timeline-card">
+            <!-- USED ASSET: 1798649685527.jpg -->
+            <img src="assets/images/1798649685527.jpg" alt="A moment worth keeping" loading="lazy">
+            <h3>The Best Memories</h3>
+            <p>Proof that the most meaningful places can be simple moments shared together.</p>
+          </div>
+        </article>
+        <article class="timeline-item scroll-reveal">
+          <div class="timeline-dot" aria-hidden="true"></div>
+          <time datetime="2026-12-31">Still becoming</time>
+          <div class="timeline-card">
+            <h3>Today</h3>
+            <p>Grateful for every page, still curious about every chapter ahead.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="letter-section section" id="letter" data-section="letter">
+      <header class="section-header letter-heading">
+        <p class="section-kicker">Chapter IV</p>
+        <h2 class="section-title scroll-reveal">Something I Never Said</h2>
+        <p>There's something I want you to read...</p>
+      </header>
+      <div class="letter-stage">
+        <button class="envelope" type="button" aria-label="Open the personal letter" aria-expanded="false">
+          <span class="envelope-back"></span>
+          <span class="envelope-letter-peek">For you</span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="wax-seal" aria-hidden="true">U</span>
+        </button>
+
+        <article class="personal-letter" aria-label="Personal letter">
+          <button class="letter-close" type="button" aria-label="Close letter">×</button>
+          <div class="letter-paper">
+            <!-- EDIT YOUR PERSONAL LETTER HERE -->
+            <p class="letter-greeting">Dear Dian,</p>
+            <p>Terimakasih sudah menjadi bagian dari cerita ku.</p>
+            <p>Mengenal mu merupakan salah satu hal terindah yang pernah terjadi. Bersama mu, setiap hari terasa seperti petualangan baru.
+              Banyak hal yang ingin ku sampaikan, tapi kata-kata seringkali tak cukup untuk menggambarkan perasaan ku. Aku hanya ingin kau tahu bahwa kehadiran mu membuat hidup ku lebih berwarna dan bermakna.
+              Kau mengajariku arti kesabaran, pengertian, dan cinta yang tulus. Setiap momen yang kita habiskan bersama adalah kenangan berharga yang akan selalu ku simpan di hati.
+            </p>
+            <p>Terimakasih telah menjadi lentera yang menerangi jalan hidupku.</p>
+            <p class="letter-signoff">With love,</p>
+            <p class="letter-name">Daniel Bancin</p>
+            <!-- END OF PERSONAL LETTER -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="finale section" id="finale" data-section="finale">
+      <div class="finale-sky" aria-hidden="true"></div>
+      <div class="finale-content">
+        <p class="section-kicker">The final page</p>
+        <h2 class="finale-title scroll-reveal">Until The Next Chapter</h2>
+        <p class="finale-text scroll-reveal">Thank you for being a part of my story. Some chapters may end, but the memories will always stay.</p>
+        <button class="gold-button replay-button" type="button">Replay Our Story <span aria-hidden="true">↻</span></button>
+        <time class="creation-date">Made with care · 31 December 2026</time>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure>
+      <img src="" alt="">
+      <figcaption><span class="lightbox-date"></span><span class="lightbox-caption"></span></figcaption>
+    </figure>
+    <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <div class="video-modal" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <button class="video-close" type="button" aria-label="Close video">×</button>
+    <video controls preload="metadata"></video>
+  </div>
+
+  <aside class="music-player" aria-label="Background music player">
+    <button class="music-toggle" type="button" aria-label="Play music">
+      <span class="music-icon"><i></i><i></i><i></i></span>
+    </button>
+    <div class="music-info">
+      <span class="music-label">Now playing</span>
+      <span class="music-title">The 1975 · About You</span>
+    </div>
+    <input class="volume-control" type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Music volume">
+  </aside>
+
+  <audio id="background-audio" autoplay muted loop preload="auto" playsinline></audio>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
